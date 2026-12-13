@@ -17,7 +17,7 @@
   },
   "dependencies": {
     "@astrojs/check": "^0.9.12",
-    "@astrojs/markdown-remark": "^7.3.9",
+    "@astrojs/markdown-remark": "^7.4.0",
     "@astrojs/rss": "^4.0.19",
     "@astrojs/sitemap": "^3.7.5",
     "@astrojs/svelte": "9.1.6",
@@ -34,7 +34,7 @@
     "@swup/astro": "^1.8.0",
     "@tailwindcss/typography": "^0.5.20",
     "@tailwindcss/vite": "^4.3.5",
-    "astro": "7.4.12",
+    "astro": "7.5.0",
     "astro-expressive-code": "^0.44.3",
     "astro-icon": "^1.2.0",
     "hastscript": "^9.0.3",
@@ -57,7 +57,7 @@
     "sanitize-html": "^2.18.2",
     "sharp": "^0.35.5",
     "stylus": "^0.64.0",
-    "svelte": "^5.57.3",
+    "svelte": "^5.60.2",
     "tailwindcss": "^4.3.5",
     "typescript": "^6.0.3",
     "unist-util-visit": "^5.2.0"
@@ -65,7 +65,7 @@
   "devDependencies": {
     "@astrojs/ts-plugin": "^1.11.0",
     "@biomejs/biome": "2.6.7",
-    "@rollup/plugin-yaml": "^5.0.1",
+    "@rollup/plugin-yaml": "^5.1.0",
     "@types/hast": "^3.0.5",
     "@types/markdown-it": "^14.2.0",
     "@types/mdast": "^4.0.4",
